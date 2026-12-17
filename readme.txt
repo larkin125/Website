@@ -1,62 +1,19 @@
-It is a premium HTML CSS template by TemplatesJungle.com
-You can use this template as a starter template and start building as you require.
+LEWIS STOCKTON WEBSITE REMAKE
 
-The code is consistent and can be easily maintained as we have followed a good coding standards. We want everyone to easily understand it and modify it according to their requirement. As the main goal of providing these templates is to give you something to work on before even starting.
+This is a full static-site redesign, not a stylesheet patch. It replaces the old template pages with a consistent dark archive / literary aesthetic inspired by The Stockton Archives wiki.
 
+Included pages: index.html, portfolio.html, A_Writers_Nook.html, Blog_1-Welcome.html, about.html, contact.html.
+Assets are locally included and resized to WebP for a much smaller upload.
 
-BOTH PERSONAL AND COMMERCIAL USE
+INSTALLATION
+1. Back up the existing GitHub Pages repository.
+2. Extract this package.
+3. Copy the contents of the extracted folder into the repository root, allowing the new pages, style.css, script.js, assets folder and CNAME to replace/add files.
+4. Commit and push to GitHub Pages.
 
-This HTML Template is provided by TemplatesJungle.com and can be used in both personal and commercial projects.
-
-
-RIGHTS
-
-You are allowed to use it in your personal projects and commercial projects.
-
-You can modify and sell it to your clients.
-
-
-PROHIBITIONS
-
-You are not permitted to resell or redistribute (paid or free) as it is. 
-
-You cannot use it to build premium templates, themes or any other goods to be sold on marketplaces.
-
-If you want to share this resource in your blog, you must point it to original TemplatesJungle.com resource page. 
-
-You cannot host the download file in your website.
-
-
-SUPPORT
-
-You can contact us to report any bugs and errors in the template. We will try and fix them immediately although it's a free resource.
-
-Feel free to let us know about what you want to see in the future downloads. We will definitely give it a thought while creating our next freebie.
-
-
-CREDITS & REFERENCES
-
-https://getbootstrap.com/
-
-Stock Photos
-https://unsplash.com/
-https://www.freepik.com/
-https://www.pexels.com/
-
-Fonts
-Google fonts
-https://fonts.google.com/
-
-Icons
-https://icomoon.io/
-
-JQuery Plugins
-
-Swiper Slider - https://swiperjs.com/
-Slick Slider - https://kenwheeler.github.io/slick/
-Chocolat.js – a Free Lightbox Plugin -http://chocolat.insipi.de/
-Magnific Lightbox - https://github.com/dimsemenov/Magnific-Popup
-
-Thanks for downloading from TemplatesJungle.com !
-
-
+NOTES
+- Existing Amazon links, store link, X/Twitter link, email address and wiki link are retained where found in the supplied site.
+- Portfolio cards retain the external destinations from the supplied portfolio page and can be filtered by setting/category.
+- This package does not include the old theme's vendor scripts or legacy template pages; the redesigned pages do not depend on them.
+- The original contact_form.php was not carried over: GitHub Pages does not execute PHP. The new contact page uses a mailto link instead.
+- The old site had template/demo pages and placeholder portfolio entries. Those have not been presented as real content.
